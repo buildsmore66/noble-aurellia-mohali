@@ -1,2 +1,7 @@
-# noble-aurellia-mohali
-Premium residential apartments in Mohali offering elegant design, strategic location, and investment opportunities.
+Noble Aurellia combines modern architecture and lifestyle-focused planning to create a premium residential destination in Mohali. Visit https://noble-aurelliamohali.com/
+
+**Why Invest**
+Modern architecture
+Excellent connectivity
+Strong future growth
+Premium community living
